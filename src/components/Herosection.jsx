@@ -25,30 +25,34 @@ const specialItem = [
 ]
 
 const Herosection = () => {
-  return (
-    <div className='flex h-[60vh]'>
-        {/* Left side */}
-        <div className='w-[70%] bg-primary-color flex flex-col justify-center'>
-            <span className='text-primary-text font-semibold '>New Seasnal Arrival </span>
-            <h1 className='text-6xl font-bold tracking-wide my-3'>Elevate your <br /> Everyday Style</h1>
-            <p className='max-w-137.5 text-gray-700/80 my-3'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est at ullam totam, nobis obcaecati quia accusantium iusto architecto, dolore nisi sed necessitatibus corrupti fuga ut facere commodi! Beatae, enim dicta.</p>
-            {/* hero buttons  */}
-            <div className='flex gap-3'>
-                <Button className='bg-gray-100 border border-gray-200 ' text = {"Shop Now"} />
-                <Button className='bg-gray-900 border border-black text-gray-100 ' text = {"Explore Collection"} />
+    return (
+        <div className='flex flex-col  items-center lg:flex-row lg:gap-5  h-[60vh] w-[90vw] overflow-hidden'>
+            {/* Left side */}
+            <div className='flex flex-col relative lg:w-[90%]'>
+                <img className='translate-y-15' src="/heroBg.png" alt="" />
+                
+                <div className='absolute top-10 lg:top-35 flex flex-col justify-center'>
+                    <span className='text-primary-text font-semibold '>New Seasnal Arrival </span>
+                    <h1 className='text-2xl lg:text-6xl font-bold tracking-wide my-1 lg:my-3'>Elevate your <br /> Everyday Style</h1>
+                    <p className='hidden lg:flex max-w-60 lg:max-w-137.5 text-gray-700/80 my-3'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est at ullam totam, nobis obcaecati quia accusantium .</p>
+                    {/* hero buttons  */}
+                    <div className='flex gap-3 mt-3 lg:mt-0'>
+                        <Button className='bg-gray-100 border border-gray-200 ' text={"Shop Now"} />
+                        <Button className='hidden lg:flex bg-gray-900 border border-black text-gray-100 ' text={"Explore Collection"} />
+                    </div>
+                 </div>
+            </div>
+
+            {/* Right side */}
+            <div className='flex justify-center  lg:flex-col lg:w-[35%]  lg:mt-0 lg:pt-10 gap-10 '>
+                {
+                    specialItem.map((card) => (
+                        <SpecialItems data={card} />
+                    ))
+                }
             </div>
         </div>
-
-        {/* Right side */}
-        <div className='flex flex-col justify-center gap-10 px-3'>
-            {
-                specialItem.map((card) => (
-                    <SpecialItems data = {card} />
-                ))
-            }
-        </div>
-    </div>
-  )
+    )
 }
 
 export default Herosection
