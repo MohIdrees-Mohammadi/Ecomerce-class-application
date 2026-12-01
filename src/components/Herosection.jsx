@@ -1,31 +1,73 @@
 import React from 'react'
+import { FaTruckMoving } from "react-icons/fa";
+import { FaSyncAlt } from "react-icons/fa";
+import { HiShieldCheck } from "react-icons/hi";
+import { FaHeadset } from "react-icons/fa";
+
+
+
+
 import Button from './Button'
 import SpecialItems from './SpecialItems'
+import bagImage from '../images/pic1.png'
+import watchesImage from '../images/pic2.png'
+import shoesImage from '../images/pic3.png'
+import Firstsection from './Firstsection.jsx';
+
 
 
 const specialItem = [
     {
-        img: "https://img.magnific.com/free-vector/classic-brown-leather-briefcase_98292-4121.jpg?semt=ais_hybrid&w=740&q=80",
-        title: "Bag 1",
-        desc: 'this is short description for 1',
+        img: bagImage,
+        title: "Bags",
+        desc: 'this is short description for Bags.',
         link: '/bag'
     },
     {
-        img: "https://img.magnific.com/free-vector/classic-brown-leather-briefcase_98292-4121.jpg?semt=ais_hybrid&w=740&q=80",
-        title: "Bag 2",
-        desc: 'this is short description for 1',
+        img: watchesImage,
+        title: "Watches",
+        desc: 'this is short description for Watches.',
         link: '/bag2'
     },
     {
-        img: "https://img.magnific.com/free-vector/classic-brown-leather-briefcase_98292-4121.jpg?semt=ais_hybrid&w=740&q=80",
-        title: "Bag 3",
-        desc: 'this is short description for 1',
+        img: shoesImage,
+        title: "Shoes",
+        desc: 'this is short description for Shoes.',
         link: '/bag3'
     },
 ]
 
+const firstSectionItems = [
+    {
+        icon:FaTruckMoving,
+        title:'FreeShiping',
+        desc:'We have delivery all of the world.' 
+
+    },
+    {
+        icon:FaSyncAlt,
+        title:'Easy Returns',
+        desc:'Returning is possible.'
+
+    },
+    {
+        icon:HiShieldCheck,
+        title:'Secure Payment',
+        desc:'You can pay any time safely.' 
+
+    },
+    {
+        icon:FaHeadset,
+        title:'24/7 Support',
+        desc:'We are available.'
+
+    },
+
+]
+
 const Herosection = () => {
     return (
+    <div>
         <div className='flex flex-col  items-center lg:flex-row lg:gap-5  h-[60vh] w-[90vw] overflow-hidden'>
             {/* Left side */}
             <div className='flex flex-col relative lg:w-[90%]'>
@@ -51,8 +93,34 @@ const Herosection = () => {
                     ))
                 }
             </div>
+
         </div>
+
+        {/*parent div   */}
+        <div >
+
+
+            {/*first Task     */}
+            <div className='flex lg:w-[90vw]  mt-10'>
+                {
+                    firstSectionItems.map((item) =>(
+                        <Firstsection data= {item} />
+                    ))
+                }
+            </div>
+
+
+
+        </div>
+
+
+
+
+    </div>
+
     )
+        
 }
+
 
 export default Herosection
