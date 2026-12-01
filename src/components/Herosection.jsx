@@ -76,7 +76,7 @@ const Herosection = () => {
                 <div className='absolute top-10 lg:top-35 flex flex-col justify-center'>
                     <span className='text-primary-text font-semibold '>New Seasnal Arrival </span>
                     <h1 className='text-2xl lg:text-6xl font-bold tracking-wide my-1 lg:my-3'>Elevate your <br /> Everyday Style</h1>
-                    <p className='hidden lg:flex max-w-60 lg:max-w-137.5 text-gray-700/80 my-3'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est at ullam totam, nobis obcaecati quia accusantium .</p>
+                    <p className='hidden lg:flex max-w-60 lg:max-w-137.5 text-gray-700/80 my-3'>Discover timeless fashion pieces designed to elevate your everyday look. From stylish accessories to elegant essentials, find the perfect touch for every occasion.</p>
                     {/* hero buttons  */}
                     <div className='flex gap-3 mt-3 lg:mt-0'>
                         <Button className='bg-gray-100 border border-gray-200 ' text={"Shop Now"} />
