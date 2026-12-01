@@ -134,7 +134,7 @@ const ShopbyCategory = () => {
                     {product.oldPrice}
                   </span>
 
-        </div>
+      </div>
 
                 {/* Rating */}
                 <div className="flex items-center gap-1 mt-2">
