@@ -68,7 +68,7 @@ const firstSectionItems = [
 const Herosection = () => {
     return (
     <div>
-        <div className='flex flex-col  items-center lg:flex-row lg:gap-5  h-[60vh] w-[90vw] overflow-hidden'>
+        <div className='flex flex-col  items-center lg:flex-row lg:gap-5  h-[60vh] w-full overflow-hidden'>
             {/* Left side */}
             <div className='flex flex-col relative lg:w-[90%]'>
                 <img className='translate-y-15' src="/heroBg.png" alt="" />

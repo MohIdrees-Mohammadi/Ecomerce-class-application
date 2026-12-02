@@ -73,20 +73,20 @@ const ShopbyCategory = () => {
   return (
     <section className="bg-white py-12 px-5 md:px-10">
 
-      <div className="w-[90vw] mx-auto">
+  <div className="w-[90vw] mx-auto">
         {/* Heading */}
         <div className="flex justify-between items-center mb-8">
           <div>
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
               Shop by Category
             </h2>
-     </div>
+          </div>
 
-         <button className="text-sm font-semibold text-gray-700 hover:text-amber-700 transition-all duration-300 cursor-pointer">
+          <button className="text-sm font-semibold text-gray-700 hover:text-amber-700 transition-all duration-300 cursor-pointer">
             View All →
           </button>
 
-    </div>
+        </div>
 
         {/* Products */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
@@ -116,7 +116,7 @@ const ShopbyCategory = () => {
                   <FaRegHeart size={17} />
                 </button>
 
-       </div>
+              </div>
 
               {/* Product Details */}
               <div className="pt-3">
@@ -134,7 +134,7 @@ const ShopbyCategory = () => {
                     {product.oldPrice}
                   </span>
 
-      </div>
+                </div>
 
                 {/* Rating */}
                 <div className="flex items-center gap-1 mt-2">
@@ -149,13 +149,10 @@ const ShopbyCategory = () => {
                   <span className="text-xs text-gray-400">
                     ({product.reviews})
                   </span>
-
-             </div>
-
-           </div>
-
-       </div>
-   ))}
+      </div>
+    </div>
+ </div>
+ ))}
 
         </div>
 
