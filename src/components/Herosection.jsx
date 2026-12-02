@@ -37,33 +37,6 @@ const specialItem = [
     },
 ]
 
-const firstSectionItems = [
-    {
-        icon:FaTruckMoving,
-        title:'FreeShiping',
-        desc:'We have delivery all of the world.' 
-
-    },
-    {
-        icon:FaSyncAlt,
-        title:'Easy Returns',
-        desc:'Returning is possible.'
-
-    },
-    {
-        icon:HiShieldCheck,
-        title:'Secure Payment',
-        desc:'You can pay any time safely.' 
-
-    },
-    {
-        icon:FaHeadset,
-        title:'24/7 Support',
-        desc:'We are available.'
-
-    },
-
-]
 
 const Herosection = () => {
     return (
@@ -96,22 +69,7 @@ const Herosection = () => {
 
         </div>
 
-        {/*parent div   */}
-        <div >
-
-
-            {/*first Task     */}
-            <div className='flex lg:w-[90vw]  mt-10'>
-                {
-                    firstSectionItems.map((item) =>(
-                        <Firstsection data= {item} />
-                    ))
-                }
-            </div>
-
-
-
-        </div>
+        
 
 
 

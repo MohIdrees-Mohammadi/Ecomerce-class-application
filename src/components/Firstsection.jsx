@@ -1,22 +1,55 @@
-import React from "react";
+import React from 'react'
 import { FaTruckMoving } from "react-icons/fa";
 import { FaSyncAlt } from "react-icons/fa";
+import { HiShieldCheck } from "react-icons/hi";
+import { FaHeadset } from "react-icons/fa";
 
-const Firstsection = ({ data }) => {
-  const Icon = data.icon;
+import Items from './Items';
+
+
+
+const firstSectionItems = [
+    {
+        icon:FaTruckMoving,
+        title:'FreeShiping',
+        desc:'We have delivery all of the world.' 
+
+    },
+    {
+        icon:FaSyncAlt,
+        title:'Easy Returns',
+        desc:'Returning is possible.'
+
+    },
+    {
+        icon:HiShieldCheck,
+        title:'Secure Payment',
+        desc:'You can pay any time safely.' 
+
+    },
+    {
+        icon:FaHeadset,
+        title:'24/7 Support',
+        desc:'We are available.'
+
+    },
+
+]
+
+const FirstSection = () => {
+
   return (
-    <div className="flex justify-around w-full">
-    <div className="flex justify-between gap-4 h-20 items-center bg-gray-50 rounded-xl p-5">
-          <Icon className='text-2xl' />
-          <div>
-          <h1 className="text-lg font-bold ">{data.title}</h1>
-          <p>{data.desc}</p>
-          </div>
-          
-        
-    </div>
-    </div>
-  );
-};
+    <div>
 
-export default Firstsection;
+        <div className='flex lg:w-[90vw]  mt-10 '>
+                {
+                    firstSectionItems.map((item) =>(
+                        <Items data= {item} />
+                    ))
+                }
+            </div>
+    </div>
+  )
+}
+
+export default FirstSection;
