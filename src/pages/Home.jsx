@@ -2,6 +2,7 @@ import React from 'react'
 import Herosection from '../components/Herosection'
 import ShopbyCategory from '../components/ShopbyCategory'
 import FirstSection from '../components/Firstsection'
+import Thelastbox from  '../components/Thelastbox'
 
 const Home = () => {
   return (
@@ -9,6 +10,7 @@ const Home = () => {
       <Herosection />
       <FirstSection />
       <ShopbyCategory />
+      <Thelastbox />
     </main>
   )
 }
