@@ -52,8 +52,8 @@ const Herosection = () => {
                     <p className='hidden lg:flex max-w-60 lg:max-w-137.5 text-gray-700/80 my-3'>Discover timeless fashion pieces designed to elevate your everyday look. From stylish accessories to elegant essentials, find the perfect touch for every occasion.</p>
                     {/* hero buttons  */}
                     <div className='flex gap-3 mt-3 lg:mt-0'>
-                        <Button className='bg-gray-100 border border-gray-200 ' text={"Shop Now"} />
-                        <Button className='hidden lg:flex bg-gray-900 border border-black text-gray-100 ' text={"Explore Collection"} />
+                        <Button className='bg-gray-100 border border-gray-200 hover:bg-gray-900 hover:text-gray-100 cursor-pointer' text={"Shop Now"} />
+                        <Button className='hidden lg:flex bg-gray-900 hover:bg-gray-200 hover:text-gray-900 border border-gray-200 text-gray-100 cursor-pointer' text={"Explore Collection"} />
                     </div>
                  </div>
             </div>
