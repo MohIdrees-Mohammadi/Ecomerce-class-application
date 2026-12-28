@@ -73,7 +73,7 @@ const ShopbyCategory = () => {
   return (
     <section className="bg-white py-12 px-5 md:px-10">
 
-  <div className="w-[90vw] mx-auto">
+  <div className="w-full">
         {/* Heading */}
         <div className="flex justify-between items-center mb-8">
           <div>
@@ -89,16 +89,16 @@ const ShopbyCategory = () => {
         </div>
 
         {/* Products */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3  w-full">
           {products.map((product) => (
             <div key={product.id} className="group">
 
               {/* Product Image */}
-              <div className="relative bg-gray-50 rounded-lg overflow-hidden aspect-square">
+              <div className="relative bg-gray-50 rounded-lg overflow-hidden w-full aspect-square ">
                 <img
                   src={product.image}
                   alt={product.name}
-                  className="w-full h-full object-cover p-8 transition duration-500 group-hover:scale-105" />
+                  className="w-full h-full object-contain p-8 transition duration-500 group-hover:scale-105" />
 
                 {/* Product Badge */}
                 {product.badge && (

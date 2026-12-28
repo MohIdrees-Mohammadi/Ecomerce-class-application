@@ -4,6 +4,7 @@ import Auth from './pages/Auth'
 import Layout from './pages/Layout'
 import ProtectedRoute from './components/ProtectedRoute'
 import Dashboard from './pages/Dashboard'
+import Register from './pages/Register'
 
 
 
@@ -23,6 +24,12 @@ const routes = createBrowserRouter([
     path: "/auth",
     element: <Auth />
   },
+
+  {
+    path: "/register",
+    element: <Register />
+  },
+
   {
     path: "/dashboard",
     element: (
@@ -31,7 +38,7 @@ const routes = createBrowserRouter([
       </ProtectedRoute>
     )
   }
-  
+
 ])
 
 
