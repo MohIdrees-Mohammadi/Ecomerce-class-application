@@ -26,6 +26,8 @@ const Auth = () => {
 
   const navigate = useNavigate()
 
+  const [agree, setAgree ] = useState(false)
+
   const handleLogin = async (e) => {
     e.preventDefault()
 
@@ -41,7 +43,10 @@ const Auth = () => {
       const { token } = res.data
 
       if (token) {
-        localStorage.setItem("token", token)
+        if (agree){
+          localStorage.setItem("token", token)
+        }
+
         navigate("/dashboard")
       } else {
         setErr("Login failed. Please try again.")
@@ -61,6 +66,7 @@ const Auth = () => {
   return (
     <main className="h-screen w-full flex flex-col md:flex-row bg-[#F5F0E8] overflow-hidden">
 
+<<<<<<< Updated upstream
       {/* IMAGE */}
       <section className="w-full md:w-[45%] h-full overflow-hidden">
         <img
@@ -74,6 +80,25 @@ const Auth = () => {
       <section className="w-full md:w-[58%] flex items-center justify-center px-6 py-12 md:px-12 lg:px-20">
 
         <div className="w-full max-w-sm scale-98">
+=======
+      <div className='relative'>
+        <input
+          placeholder='password'
+          className='px-2 py-1 rounded outline-none border border-black'
+          type={showPassword ? "text" : "password"}
+          value={password} onChange={(e) => setPassword(e.target.value)} />
+          {
+            showPassword? (<FaEyeLowVision className='absolute right-3 top-2' onClick={()=> setShowPassword(false)} />):  (<FaEye className='absolute right-3 top-2' onClick={()=> setShowPassword(true )} />)
+          }
+          
+          
+      </div>
+      
+      <input type="checkbox" checked = {agree} onChange={(e) => setAgree(e.target.checked)}/>
+      {
+        agree ? "Checked": "Not checked"
+      }
+>>>>>>> Stashed changes
 
           {/* LOGO */}
           <div className="flex flex-col items-center justify-center gap-2 mb-10">
